@@ -1,0 +1,1563 @@
+{
+  "dataset": {
+    "name": "Bangladesh Major Crop Water Requirement Parameters",
+    "country": "Bangladesh",
+    "version": "1.0",
+    "units": {
+      "kc": "dimensionless",
+      "root_depth": "m",
+      "water_requirement": "mm per growing season",
+      "growth_duration": "days"
+    },
+    "methodology": {
+      "reference_et": "FAO-56 Penman-Monteith",
+      "crop_et_equation": "ETc = ETo × Kc",
+      "irrigation_requirement_equation": "IR = max(0, ETc - Pe - ΔS)",
+      "kc_method": "Single crop coefficient",
+      "note": "Monthly Kc values are approximate stage-based values for planning/model initialization."
+    }
+  },
+
+  "crops": [
+
+    {
+      "id": "rice_aus",
+      "name": "Rice",
+      "season": "Aus",
+      "category": "cereal",
+      "local_name": "Aus Dhan",
+      "growth_duration_days": {
+        "min": 90,
+        "max": 120
+      },
+      "planting_period": "March-April",
+      "harvest_period": "July-August",
+      "planting_month": 4,
+      "harvest_month": 7,
+      "root_depth_m": 0.30,
+      "kc": {
+        "initial": 1.10,
+        "mid": 1.20,
+        "end": 1.00
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": null,
+        "Mar": 1.10,
+        "Apr": 1.10,
+        "May": 1.20,
+        "Jun": 1.20,
+        "Jul": 1.00,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 450,
+        "max": 700
+      },
+      "depletion_fraction_p": 0.20,
+      "water_sensitivity": "high",
+      "irrigation_dependency": "medium"
+    },
+
+    {
+      "id": "rice_aman",
+      "name": "Rice",
+      "season": "Aman",
+      "category": "cereal",
+      "local_name": "Aman Dhan",
+      "growth_duration_days": {
+        "min": 110,
+        "max": 150
+      },
+      "planting_period": "June-August",
+      "harvest_period": "November-January",
+      "planting_month": 7,
+      "harvest_month": 12,
+      "root_depth_m": 0.30,
+      "kc": {
+        "initial": 1.10,
+        "mid": 1.20,
+        "end": 1.00
+      },
+      "kc_monthly": {
+        "Jan": 1.00,
+        "Feb": null,
+        "Mar": null,
+        "Apr": null,
+        "May": null,
+        "Jun": 1.10,
+        "Jul": 1.10,
+        "Aug": 1.20,
+        "Sep": 1.20,
+        "Oct": 1.20,
+        "Nov": 1.00,
+        "Dec": 1.00
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 450,
+        "max": 700
+      },
+      "depletion_fraction_p": 0.20,
+      "water_sensitivity": "high",
+      "irrigation_dependency": "low-medium"
+    },
+
+    {
+      "id": "rice_boro",
+      "name": "Rice",
+      "season": "Boro",
+      "category": "cereal",
+      "local_name": "Boro Dhan",
+      "growth_duration_days": {
+        "min": 120,
+        "max": 160
+      },
+      "planting_period": "December-January",
+      "harvest_period": "April-May",
+      "planting_month": 1,
+      "harvest_month": 5,
+      "root_depth_m": 0.30,
+      "kc": {
+        "initial": 1.10,
+        "mid": 1.20,
+        "end": 1.00
+      },
+      "kc_monthly": {
+        "Jan": 1.10,
+        "Feb": 1.10,
+        "Mar": 1.20,
+        "Apr": 1.20,
+        "May": 1.00,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": 1.10
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 500,
+        "max": 800
+      },
+      "depletion_fraction_p": 0.20,
+      "water_sensitivity": "very_high",
+      "irrigation_dependency": "very_high"
+    },
+
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "category": "cereal",
+      "local_name": "Gom",
+      "growth_duration_days": {
+        "min": 120,
+        "max": 150
+      },
+      "planting_period": "November-December",
+      "harvest_period": "March-April",
+      "planting_month": 11,
+      "harvest_month": 4,
+      "root_depth_m": 1.50,
+      "kc": {
+        "initial": 0.35,
+        "mid": 1.15,
+        "end": 0.45
+      },
+      "kc_monthly": {
+        "Jan": 0.75,
+        "Feb": 1.15,
+        "Mar": 0.85,
+        "Apr": 0.45,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": 0.35,
+        "Dec": 0.50
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 450,
+        "max": 650
+      },
+      "depletion_fraction_p": 0.55,
+      "water_sensitivity": "medium",
+      "irrigation_dependency": "medium-high"
+    },
+
+    {
+      "id": "maize",
+      "name": "Maize",
+      "category": "cereal",
+      "local_name": "Bhutta",
+      "growth_duration_days": {
+        "min": 120,
+        "max": 150
+      },
+      "planting_period": "November-January",
+      "harvest_period": "March-May",
+      "planting_month": 12,
+      "harvest_month": 4,
+      "root_depth_m": 1.50,
+      "kc": {
+        "initial": 0.40,
+        "mid": 1.15,
+        "end": 0.70
+      },
+      "kc_monthly": {
+        "Jan": 0.55,
+        "Feb": 0.90,
+        "Mar": 1.15,
+        "Apr": 0.70,
+        "May": 0.70,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": 0.40,
+        "Dec": 0.40
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 500,
+        "max": 800
+      },
+      "depletion_fraction_p": 0.55,
+      "water_sensitivity": "medium-high",
+      "irrigation_dependency": "medium"
+    },
+
+    {
+      "id": "potato",
+      "name": "Potato",
+      "category": "tuber",
+      "local_name": "Alu",
+      "growth_duration_days": {
+        "min": 90,
+        "max": 120
+      },
+      "planting_period": "October-November",
+      "harvest_period": "January-March",
+      "planting_month": 10,
+      "harvest_month": 2,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.45,
+        "mid": 1.15,
+        "end": 0.85
+      },
+      "kc_monthly": {
+        "Jan": 1.15,
+        "Feb": 0.85,
+        "Mar": null,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": 0.45,
+        "Nov": 0.75,
+        "Dec": 1.05
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 500,
+        "max": 700
+      },
+      "depletion_fraction_p": 0.35,
+      "water_sensitivity": "high",
+      "irrigation_dependency": "high"
+    },
+
+    {
+      "id": "jute",
+      "name": "Jute",
+      "category": "fiber",
+      "local_name": "Pat",
+      "growth_duration_days": {
+        "min": 100,
+        "max": 140
+      },
+      "planting_period": "March-April",
+      "harvest_period": "July-August",
+      "planting_month": 4,
+      "harvest_month": 8,
+      "root_depth_m": 1.20,
+      "kc": {
+        "initial": 0.35,
+        "mid": 1.10,
+        "end": 0.25
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": null,
+        "Mar": 0.35,
+        "Apr": 0.55,
+        "May": 0.90,
+        "Jun": 1.10,
+        "Jul": 1.10,
+        "Aug": 0.25,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 500,
+        "max": 750
+      },
+      "depletion_fraction_p": 0.55,
+      "water_sensitivity": "medium",
+      "irrigation_dependency": "low-medium"
+    },
+
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "category": "oilseed",
+      "local_name": "Shorisha",
+      "growth_duration_days": {
+        "min": 80,
+        "max": 110
+      },
+      "planting_period": "October-November",
+      "harvest_period": "January-February",
+      "planting_month": 11,
+      "harvest_month": 2,
+      "root_depth_m": 1.20,
+      "kc": {
+        "initial": 0.35,
+        "mid": 1.10,
+        "end": 0.40
+      },
+      "kc_monthly": {
+        "Jan": 1.00,
+        "Feb": 0.40,
+        "Mar": null,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": 0.35,
+        "Nov": 0.50,
+        "Dec": 1.10
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 350,
+        "max": 500
+      },
+      "depletion_fraction_p": 0.55,
+      "water_sensitivity": "medium",
+      "irrigation_dependency": "medium"
+    },
+
+    {
+      "id": "lentil",
+      "name": "Lentil",
+      "category": "pulse",
+      "local_name": "Masur Dal",
+      "growth_duration_days": {
+        "min": 100,
+        "max": 130
+      },
+      "planting_period": "October-November",
+      "harvest_period": "February-March",
+      "planting_month": 11,
+      "harvest_month": 3,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.45,
+        "mid": 1.10,
+        "end": 0.50
+      },
+      "kc_monthly": {
+        "Jan": 0.80,
+        "Feb": 1.10,
+        "Mar": 0.50,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": 0.45,
+        "Nov": 0.55,
+        "Dec": 0.75
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 300,
+        "max": 450
+      },
+      "depletion_fraction_p": 0.50,
+      "water_sensitivity": "medium",
+      "irrigation_dependency": "low-medium"
+    },
+
+    {
+      "id": "mungbean",
+      "name": "Mung Bean",
+      "category": "pulse",
+      "local_name": "Mug Dal",
+      "growth_duration_days": {
+        "min": 60,
+        "max": 90
+      },
+      "planting_period": "February-April",
+      "harvest_period": "April-June",
+      "planting_month": 3,
+      "harvest_month": 5,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.40,
+        "mid": 1.10,
+        "end": 0.35
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": 0.40,
+        "Mar": 0.70,
+        "Apr": 1.10,
+        "May": 0.35,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 300,
+        "max": 450
+      },
+      "depletion_fraction_p": 0.45,
+      "water_sensitivity": "medium"
+    },
+
+    {
+      "id": "black_gram",
+      "name": "Black Gram",
+      "category": "pulse",
+      "local_name": "Mash Kalai",
+      "growth_duration_days": {
+        "min": 70,
+        "max": 100
+      },
+      "planting_period": "March-April",
+      "harvest_period": "May-June",
+      "planting_month": 3,
+      "harvest_month": 5,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.40,
+        "mid": 1.10,
+        "end": 0.35
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": null,
+        "Mar": 0.40,
+        "Apr": 1.00,
+        "May": 0.35,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 300,
+        "max": 450
+      },
+      "depletion_fraction_p": 0.45
+    },
+
+    {
+      "id": "chickpea",
+      "name": "Chickpea",
+      "category": "pulse",
+      "local_name": "Chola",
+      "growth_duration_days": {
+        "min": 100,
+        "max": 130
+      },
+      "planting_period": "October-November",
+      "harvest_period": "February-March",
+      "planting_month": 11,
+      "harvest_month": 3,
+      "root_depth_m": 1.00,
+      "kc": {
+        "initial": 0.40,
+        "mid": 1.05,
+        "end": 0.40
+      },
+      "kc_monthly": {
+        "Jan": 0.80,
+        "Feb": 1.05,
+        "Mar": 0.40,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": 0.40,
+        "Nov": 0.55,
+        "Dec": 0.70
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 300,
+        "max": 450
+      },
+      "depletion_fraction_p": 0.50
+    },
+
+    {
+      "id": "groundnut",
+      "name": "Groundnut",
+      "category": "oilseed",
+      "local_name": "Badam",
+      "growth_duration_days": {
+        "min": 120,
+        "max": 150
+      },
+      "planting_period": "February-April",
+      "harvest_period": "June-August",
+      "planting_month": 3,
+      "harvest_month": 7,
+      "root_depth_m": 1.00,
+      "kc": {
+        "initial": 0.45,
+        "mid": 1.05,
+        "end": 0.70
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": 0.45,
+        "Mar": 0.65,
+        "Apr": 1.00,
+        "May": 1.05,
+        "Jun": 1.05,
+        "Jul": 0.70,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 500,
+        "max": 700
+      },
+      "depletion_fraction_p": 0.50
+    },
+
+    {
+      "id": "soybean",
+      "name": "Soybean",
+      "category": "oilseed",
+      "local_name": "Soybean",
+      "growth_duration_days": {
+        "min": 110,
+        "max": 140
+      },
+      "planting_period": "July-August",
+      "harvest_period": "October-November",
+      "planting_month": 8,
+      "harvest_month": 11,
+      "root_depth_m": 1.00,
+      "kc": {
+        "initial": 0.40,
+        "mid": 1.10,
+        "end": 0.60
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": null,
+        "Mar": null,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": 0.40,
+        "Aug": 0.70,
+        "Sep": 1.10,
+        "Oct": 1.10,
+        "Nov": 0.60,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 450,
+        "max": 700
+      },
+      "depletion_fraction_p": 0.50
+    },
+
+    {
+      "id": "sesame",
+      "name": "Sesame",
+      "category": "oilseed",
+      "local_name": "Til",
+      "growth_duration_days": {
+        "min": 80,
+        "max": 110
+      },
+      "planting_period": "March-April",
+      "harvest_period": "June-August",
+      "planting_month": 4,
+      "harvest_month": 7,
+      "root_depth_m": 1.00,
+      "kc": {
+        "initial": 0.35,
+        "mid": 1.10,
+        "end": 0.50
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": null,
+        "Mar": 0.35,
+        "Apr": 0.65,
+        "May": 1.10,
+        "Jun": 1.10,
+        "Jul": 0.50,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 350,
+        "max": 550
+      },
+      "depletion_fraction_p": 0.55
+    },
+
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "category": "oilseed",
+      "local_name": "Surjomukhi",
+      "growth_duration_days": {
+        "min": 100,
+        "max": 130
+      },
+      "planting_period": "November-February",
+      "harvest_period": "March-May",
+      "planting_month": 12,
+      "harvest_month": 4,
+      "root_depth_m": 1.50,
+      "kc": {
+        "initial": 0.35,
+        "mid": 1.15,
+        "end": 0.55
+      },
+      "kc_monthly": {
+        "Jan": 0.60,
+        "Feb": 0.90,
+        "Mar": 1.15,
+        "Apr": 0.55,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": 0.35,
+        "Dec": 0.40
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 450,
+        "max": 650
+      },
+      "depletion_fraction_p": 0.45
+    },
+
+    {
+      "id": "sugarcane",
+      "name": "Sugarcane",
+      "category": "sugar_crop",
+      "local_name": "Akher",
+      "growth_duration_days": {
+        "min": 270,
+        "max": 365
+      },
+      "planting_period": "October-March",
+      "harvest_period": "October-March",
+      "planting_month": 11,
+      "harvest_month": 2,
+      "root_depth_m": 1.50,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.10,
+        "end": 0.80
+      },
+      "kc_monthly": {
+        "Jan": 0.80,
+        "Feb": 0.80,
+        "Mar": 0.90,
+        "Apr": 1.00,
+        "May": 1.10,
+        "Jun": 1.10,
+        "Jul": 1.10,
+        "Aug": 1.10,
+        "Sep": 1.10,
+        "Oct": 0.95,
+        "Nov": 0.80,
+        "Dec": 0.75
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 1500,
+        "max": 2500
+      },
+      "depletion_fraction_p": 0.65,
+      "water_sensitivity": "high",
+      "irrigation_dependency": "high"
+    },
+
+    {
+      "id": "onion",
+      "name": "Onion",
+      "category": "vegetable",
+      "local_name": "Peyaj",
+      "growth_duration_days": {
+        "min": 120,
+        "max": 180
+      },
+      "planting_period": "October-December",
+      "harvest_period": "February-April",
+      "planting_month": 11,
+      "harvest_month": 3,
+      "root_depth_m": 0.40,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.05,
+        "end": 0.75
+      },
+      "kc_monthly": {
+        "Jan": 0.75,
+        "Feb": 1.05,
+        "Mar": 0.75,
+        "Apr": 0.75,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": 0.50,
+        "Nov": 0.60,
+        "Dec": 0.75
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 350,
+        "max": 550
+      },
+      "depletion_fraction_p": 0.25,
+      "water_sensitivity": "high"
+    },
+
+    {
+      "id": "garlic",
+      "name": "Garlic",
+      "category": "spice",
+      "local_name": "Roshun",
+      "growth_duration_days": {
+        "min": 120,
+        "max": 180
+      },
+      "planting_period": "October-November",
+      "harvest_period": "February-March",
+      "planting_month": 11,
+      "harvest_month": 3,
+      "root_depth_m": 0.30,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.00,
+        "end": 0.70
+      },
+      "kc_monthly": {
+        "Jan": 0.75,
+        "Feb": 1.00,
+        "Mar": 0.70,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": 0.50,
+        "Nov": 0.60,
+        "Dec": 0.75
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 350,
+        "max": 500
+      },
+      "depletion_fraction_p": 0.25
+    },
+
+    {
+      "id": "chili",
+      "name": "Chili",
+      "category": "spice",
+      "local_name": "Morich",
+      "growth_duration_days": {
+        "min": 150,
+        "max": 210
+      },
+      "planting_period": "September-November",
+      "harvest_period": "January-April",
+      "planting_month": 10,
+      "harvest_month": 3,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.60,
+        "mid": 1.05,
+        "end": 0.90
+      },
+      "kc_monthly": {
+        "Jan": 0.90,
+        "Feb": 1.05,
+        "Mar": 0.90,
+        "Apr": 0.90,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": 0.60,
+        "Oct": 0.70,
+        "Nov": 0.85,
+        "Dec": 1.00
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 600,
+        "max": 900
+      },
+      "depletion_fraction_p": 0.35
+    },
+
+    {
+      "id": "tomato",
+      "name": "Tomato",
+      "category": "vegetable",
+      "local_name": "Tomato",
+      "growth_duration_days": {
+        "min": 120,
+        "max": 180
+      },
+      "planting_period": "October-November",
+      "harvest_period": "January-April",
+      "planting_month": 10,
+      "harvest_month": 3,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.60,
+        "mid": 1.15,
+        "end": 0.80
+      },
+      "kc_monthly": {
+        "Jan": 1.00,
+        "Feb": 1.15,
+        "Mar": 0.80,
+        "Apr": 0.80,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": 0.60,
+        "Nov": 0.75,
+        "Dec": 1.00
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 400,
+        "max": 800
+      },
+      "depletion_fraction_p": 0.40
+    },
+
+    {
+      "id": "eggplant",
+      "name": "Eggplant",
+      "category": "vegetable",
+      "local_name": "Begun",
+      "growth_duration_days": {
+        "min": 120,
+        "max": 180
+      },
+      "planting_period": "September-November",
+      "harvest_period": "December-April",
+      "planting_month": 10,
+      "harvest_month": 3,
+      "root_depth_m": 0.80,
+      "kc": {
+        "initial": 0.60,
+        "mid": 1.15,
+        "end": 0.90
+      },
+      "kc_monthly": {
+        "Jan": 1.10,
+        "Feb": 1.15,
+        "Mar": 0.90,
+        "Apr": 0.90,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": 0.60,
+        "Oct": 0.75,
+        "Nov": 0.95,
+        "Dec": 1.05
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 500,
+        "max": 800
+      },
+      "depletion_fraction_p": 0.40
+    },
+
+    {
+      "id": "okra",
+      "name": "Okra",
+      "category": "vegetable",
+      "local_name": "Dherosh",
+      "growth_duration_days": {
+        "min": 90,
+        "max": 130
+      },
+      "planting_period": "March-April",
+      "harvest_period": "June-August",
+      "planting_month": 4,
+      "harvest_month": 7,
+      "root_depth_m": 0.90,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.05,
+        "end": 0.90
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": null,
+        "Mar": 0.50,
+        "Apr": 0.70,
+        "May": 1.05,
+        "Jun": 1.05,
+        "Jul": 0.90,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 450,
+        "max": 650
+      },
+      "depletion_fraction_p": 0.45
+    },
+
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "category": "vegetable",
+      "local_name": "Shosha",
+      "growth_duration_days": {
+        "min": 90,
+        "max": 120
+      },
+      "planting_period": "February-April",
+      "harvest_period": "April-June",
+      "planting_month": 3,
+      "harvest_month": 5,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.00,
+        "end": 0.75
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": 0.50,
+        "Mar": 0.70,
+        "Apr": 1.00,
+        "May": 0.75,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 400,
+        "max": 600
+      },
+      "depletion_fraction_p": 0.35
+    },
+
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "category": "vegetable",
+      "local_name": "Misti Kumra",
+      "growth_duration_days": {
+        "min": 100,
+        "max": 150
+      },
+      "planting_period": "September-November",
+      "harvest_period": "January-March",
+      "planting_month": 10,
+      "harvest_month": 2,
+      "root_depth_m": 1.00,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.00,
+        "end": 0.75
+      },
+      "kc_monthly": {
+        "Jan": 1.00,
+        "Feb": 0.75,
+        "Mar": 0.75,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": 0.50,
+        "Oct": 0.70,
+        "Nov": 0.90,
+        "Dec": 1.00
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 400,
+        "max": 600
+      },
+      "depletion_fraction_p": 0.45
+    },
+
+    {
+      "id": "bottle_gourd",
+      "name": "Bottle Gourd",
+      "category": "vegetable",
+      "local_name": "Lau",
+      "growth_duration_days": {
+        "min": 100,
+        "max": 150
+      },
+      "planting_period": "February-April",
+      "harvest_period": "May-August",
+      "planting_month": 3,
+      "harvest_month": 7,
+      "root_depth_m": 1.00,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.00,
+        "end": 0.75
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": 0.50,
+        "Mar": 0.70,
+        "Apr": 0.95,
+        "May": 1.00,
+        "Jun": 1.00,
+        "Jul": 0.75,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 400,
+        "max": 600
+      },
+      "depletion_fraction_p": 0.40
+    },
+
+    {
+      "id": "bitter_gourd",
+      "name": "Bitter Gourd",
+      "category": "vegetable",
+      "local_name": "Korola",
+      "growth_duration_days": {
+        "min": 100,
+        "max": 140
+      },
+      "planting_period": "February-April",
+      "harvest_period": "May-August",
+      "planting_month": 3,
+      "harvest_month": 7,
+      "root_depth_m": 0.80,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.00,
+        "end": 0.75
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": 0.50,
+        "Mar": 0.70,
+        "Apr": 1.00,
+        "May": 1.00,
+        "Jun": 1.00,
+        "Jul": 0.75,
+        "Aug": null,
+        "Sep": null,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 400,
+        "max": 600
+      },
+      "depletion_fraction_p": 0.40
+    },
+
+    {
+      "id": "pointed_gourd",
+      "name": "Pointed Gourd",
+      "category": "vegetable",
+      "local_name": "Potol",
+      "growth_duration_days": {
+        "min": 120,
+        "max": 180
+      },
+      "planting_period": "February-April",
+      "harvest_period": "May-September",
+      "planting_month": 3,
+      "harvest_month": 8,
+      "root_depth_m": 0.80,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.00,
+        "end": 0.80
+      },
+      "kc_monthly": {
+        "Jan": null,
+        "Feb": 0.50,
+        "Mar": 0.70,
+        "Apr": 0.95,
+        "May": 1.00,
+        "Jun": 1.00,
+        "Jul": 1.00,
+        "Aug": 0.80,
+        "Sep": 0.80,
+        "Oct": null,
+        "Nov": null,
+        "Dec": null
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 450,
+        "max": 650
+      },
+      "depletion_fraction_p": 0.40
+    },
+
+    {
+      "id": "cabbage",
+      "name": "Cabbage",
+      "category": "vegetable",
+      "local_name": "Badhakopi",
+      "growth_duration_days": {
+        "min": 90,
+        "max": 140
+      },
+      "planting_period": "September-November",
+      "harvest_period": "December-February",
+      "planting_month": 10,
+      "harvest_month": 1,
+      "root_depth_m": 0.50,
+      "kc": {
+        "initial": 0.45,
+        "mid": 1.05,
+        "end": 0.90
+      },
+      "kc_monthly": {
+        "Jan": 0.90,
+        "Feb": null,
+        "Mar": null,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": 0.45,
+        "Oct": 0.75,
+        "Nov": 1.05,
+        "Dec": 1.05
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 350,
+        "max": 500
+      },
+      "depletion_fraction_p": 0.30
+    },
+
+    {
+      "id": "cauliflower",
+      "name": "Cauliflower",
+      "category": "vegetable",
+      "local_name": "Phulkopi",
+      "growth_duration_days": {
+        "min": 90,
+        "max": 140
+      },
+      "planting_period": "September-November",
+      "harvest_period": "December-February",
+      "planting_month": 10,
+      "harvest_month": 1,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.45,
+        "mid": 1.05,
+        "end": 0.95
+      },
+      "kc_monthly": {
+        "Jan": 0.95,
+        "Feb": null,
+        "Mar": null,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": 0.45,
+        "Oct": 0.75,
+        "Nov": 1.05,
+        "Dec": 1.05
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 350,
+        "max": 500
+      },
+      "depletion_fraction_p": 0.30
+    },
+
+    {
+      "id": "radish",
+      "name": "Radish",
+      "category": "vegetable",
+      "local_name": "Mula",
+      "growth_duration_days": {
+        "min": 35,
+        "max": 60
+      },
+      "planting_period": "October-January",
+      "harvest_period": "November-February",
+      "planting_month": 11,
+      "harvest_month": 1,
+      "root_depth_m": 0.40,
+      "kc": {
+        "initial": 0.45,
+        "mid": 0.90,
+        "end": 0.90
+      },
+      "kc_monthly": {
+        "Jan": 0.90,
+        "Feb": 0.90,
+        "Mar": null,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": 0.45,
+        "Nov": 0.70,
+        "Dec": 0.90
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 250,
+        "max": 400
+      },
+      "depletion_fraction_p": 0.30
+    },
+
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "category": "vegetable",
+      "local_name": "Gajor",
+      "growth_duration_days": {
+        "min": 90,
+        "max": 120
+      },
+      "planting_period": "October-November",
+      "harvest_period": "January-February",
+      "planting_month": 11,
+      "harvest_month": 1,
+      "root_depth_m": 0.90,
+      "kc": {
+        "initial": 0.45,
+        "mid": 1.05,
+        "end": 0.90
+      },
+      "kc_monthly": {
+        "Jan": 0.90,
+        "Feb": 0.90,
+        "Mar": null,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": null,
+        "Oct": 0.45,
+        "Nov": 0.75,
+        "Dec": 1.05
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 300,
+        "max": 450
+      },
+      "depletion_fraction_p": 0.35
+    },
+
+    {
+      "id": "sweet_potato",
+      "name": "Sweet Potato",
+      "category": "tuber",
+      "local_name": "Misti Alu",
+      "growth_duration_days": {
+        "min": 100,
+        "max": 150
+      },
+      "planting_period": "September-November",
+      "harvest_period": "January-March",
+      "planting_month": 10,
+      "harvest_month": 2,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.50,
+        "mid": 1.10,
+        "end": 0.80
+      },
+      "kc_monthly": {
+        "Jan": 1.10,
+        "Feb": 0.80,
+        "Mar": 0.80,
+        "Apr": null,
+        "May": null,
+        "Jun": null,
+        "Jul": null,
+        "Aug": null,
+        "Sep": 0.50,
+        "Oct": 0.75,
+        "Nov": 1.00,
+        "Dec": 1.10
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 400,
+        "max": 600
+      },
+      "depletion_fraction_p": 0.40
+    },
+
+    {
+      "id": "banana",
+      "name": "Banana",
+      "category": "fruit",
+      "local_name": "Kola",
+      "growth_duration_days": {
+        "min": 300,
+        "max": 365
+      },
+      "planting_period": "Year-round",
+      "harvest_period": "Year-round",
+      "planting_month": 1,
+      "harvest_month": 12,
+      "root_depth_m": 0.90,
+      "kc": {
+        "initial": 0.70,
+        "mid": 1.10,
+        "end": 1.10
+      },
+      "kc_monthly": {
+        "Jan": 0.70,
+        "Feb": 0.75,
+        "Mar": 0.80,
+        "Apr": 0.85,
+        "May": 0.90,
+        "Jun": 1.00,
+        "Jul": 1.10,
+        "Aug": 1.10,
+        "Sep": 1.10,
+        "Oct": 1.10,
+        "Nov": 1.10,
+        "Dec": 1.10
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 1200,
+        "max": 2200
+      },
+      "depletion_fraction_p": 0.35,
+      "water_sensitivity": "high"
+    },
+
+    {
+      "id": "mango",
+      "name": "Mango",
+      "category": "fruit",
+      "local_name": "Aam",
+      "growth_duration_days": 365,
+      "planting_period": "June-August",
+      "harvest_period": "May-July",
+      "planting_month": 7,
+      "harvest_month": 6,
+      "root_depth_m": 2.00,
+      "kc": {
+        "initial": 0.50,
+        "mid": 0.90,
+        "end": 0.70
+      },
+      "kc_monthly": {
+        "Jan": 0.70,
+        "Feb": 0.70,
+        "Mar": 0.80,
+        "Apr": 0.90,
+        "May": 0.90,
+        "Jun": 0.70,
+        "Jul": 0.70,
+        "Aug": 0.70,
+        "Sep": 0.70,
+        "Oct": 0.70,
+        "Nov": 0.70,
+        "Dec": 0.70
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 700,
+        "max": 1200
+      },
+      "depletion_fraction_p": 0.65
+    },
+
+    {
+      "id": "papaya",
+      "name": "Papaya",
+      "category": "fruit",
+      "local_name": "Pepe",
+      "growth_duration_days": {
+        "min": 240,
+        "max": 365
+      },
+      "planting_period": "Year-round",
+      "harvest_period": "Year-round",
+      "planting_month": 1,
+      "harvest_month": 12,
+      "root_depth_m": 0.60,
+      "kc": {
+        "initial": 0.60,
+        "mid": 1.00,
+        "end": 1.00
+      },
+      "kc_monthly": {
+        "Jan": 0.60,
+        "Feb": 0.70,
+        "Mar": 0.80,
+        "Apr": 0.90,
+        "May": 1.00,
+        "Jun": 1.00,
+        "Jul": 1.00,
+        "Aug": 1.00,
+        "Sep": 1.00,
+        "Oct": 1.00,
+        "Nov": 1.00,
+        "Dec": 1.00
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 1000,
+        "max": 1600
+      },
+      "depletion_fraction_p": 0.40
+    },
+
+    {
+      "id": "pineapple",
+      "name": "Pineapple",
+      "category": "fruit",
+      "local_name": "Anaras",
+      "growth_duration_days": {
+        "min": 300,
+        "max": 450
+      },
+      "planting_period": "March-August",
+      "harvest_period": "Year-round",
+      "planting_month": 5,
+      "harvest_month": 12,
+      "root_depth_m": 0.50,
+      "kc": {
+        "initial": 0.50,
+        "mid": 0.90,
+        "end": 0.80
+      },
+      "kc_monthly": {
+        "Jan": 0.80,
+        "Feb": 0.80,
+        "Mar": 0.80,
+        "Apr": 0.85,
+        "May": 0.90,
+        "Jun": 0.90,
+        "Jul": 0.90,
+        "Aug": 0.90,
+        "Sep": 0.90,
+        "Oct": 0.90,
+        "Nov": 0.85,
+        "Dec": 0.80
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 700,
+        "max": 1000
+      },
+      "depletion_fraction_p": 0.50
+    },
+
+    {
+      "id": "guava",
+      "name": "Guava",
+      "category": "fruit",
+      "local_name": "Peyara",
+      "growth_duration_days": 365,
+      "planting_period": "June-August",
+      "harvest_period": "Year-round",
+      "planting_month": 7,
+      "harvest_month": 12,
+      "root_depth_m": 1.20,
+      "kc": {
+        "initial": 0.50,
+        "mid": 0.90,
+        "end": 0.75
+      },
+      "kc_monthly": {
+        "Jan": 0.75,
+        "Feb": 0.75,
+        "Mar": 0.80,
+        "Apr": 0.90,
+        "May": 0.90,
+        "Jun": 0.80,
+        "Jul": 0.75,
+        "Aug": 0.75,
+        "Sep": 0.80,
+        "Oct": 0.85,
+        "Nov": 0.85,
+        "Dec": 0.75
+      },
+      "seasonal_crop_water_requirement_mm": {
+        "min": 700,
+        "max": 1200
+      },
+      "depletion_fraction_p": 0.50
+    }
+  ]
+}
