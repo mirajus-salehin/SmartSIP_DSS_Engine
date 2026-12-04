@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-white text-[#54595F] font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif text-[#31512A] tracking-tight;
+  }
+}
+
+@layer components {
+  /* Official smartsipplus.org editorial card style */
+  .sip-card {
+    @apply bg-white border border-[#E2DFD5] shadow-[0_2px_14px_rgba(49,81,42,0.05)];
+  }
+
+  /* Signature circular golden-ringed icon badge from smartsipplus.org Key Impact Areas */
+  .sip-icon-badge {
+    @apply inline-flex items-center justify-center rounded-full bg-white border-2 border-[#FDD062] text-[#5B8C51] shadow-sm;
+  }
+
+  /* Primary pill CTA matching smartsipplus.org (#31512A pill button) */
+  .sip-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-[#31512A] hover:bg-[#5B8C51] text-white font-medium tracking-wide transition-colors shadow-sm;
+  }
+
+  /* Secondary sage outline button */
+  .sip-btn-outline {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-full border border-[#5B8C51] bg-white hover:bg-[#5B8C51] text-[#31512A] hover:text-white font-medium transition-colors;
+  }
+
+  /* Warm golden accent badge */
+  .sip-gold-pill {
+    @apply inline-flex items-center gap-1 rounded-full bg-[#FDD062] text-[#31512A] font-semibold;
+  }
+}
+
+/* Custom scrollbar styled in sage & stone */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7f7f7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7dcc4;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #5b8c51;
+}
+
+/* Leaflet overrides */
+.leaflet-container {
+  font-family: 'Roboto', system-ui, sans-serif;
+  z-index: 10;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
